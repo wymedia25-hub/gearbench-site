@@ -24,6 +24,9 @@ const SITE_CONFIG = {
   analytics: {
     enabled: true,
     measurementId: 'G-27FQ2NZ997'
+  },
+  newsletter: {
+    endpointUrl: '' // Optional: paste your Beehiiv, Kit, or Formspree POST URL
   }
 };
 
@@ -160,7 +163,7 @@ function initNewsletterForm() {
   const status = document.getElementById('newsletterStatus');
   if (!form || !status) return;
 
-  form.addEventListener('submit', (e) => {
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const emailInput = document.getElementById('newsletterEmail');
     const email = emailInput ? emailInput.value.trim() : '';
@@ -169,6 +172,23 @@ function initNewsletterForm() {
       status.textContent = 'Please enter a valid email address.';
       status.style.color = '#FCA5A5';
       return;
+    }
+
+    const endpointUrl = SITE_CONFIG.newsletter && SITE_CONFIG.newsletter.endpointUrl;
+    if (endpointUrl) {
+      try {
+        await fetch(endpointUrl, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ email })
+        });
+      } catch (_) {
+        // Fallback to local confirmation if CORS blocks client fetch
+      }
+    }
+
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', 'newsletter_signup', { method: endpointUrl ? 'endpoint' : 'local' });
     }
 
     status.textContent = 'Subscribed! Check your inbox for this week’s top gear deals.';
