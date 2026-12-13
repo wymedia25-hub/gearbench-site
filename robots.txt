@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wymedia25-hub.github.io/gearbench-site/sitemap.xml
+Sitemap: https://wymedia25-hub.github.io/sitemap.xml
