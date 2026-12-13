@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Editorial Team — GearBench</title>
+  <meta name="description" content="Get in touch with the GearBench editorial team for review inquiries, corrections, or partnership questions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">GearBench<span class="brand-dot">.</span></a>
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="guide-laptops.html">Laptops</a>
+        <a href="guide-audio.html">Audio</a>
+        <a href="guide-desk-setup.html">Desk Setups</a>
+        <a href="guide-software.html">Software</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <div class="container-narrow">
+      <article class="prose-card">
+        <span class="category-tag">Get In Touch</span>
+        <h1>Contact GearBench</h1>
+        <p>Have a question about a product we reviewed, a price correction, or a media inquiry? Send us a note below.</p>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="contactName">Your Name</label>
+            <input type="text" id="contactName" required placeholder="Alex Morgan" />
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Email Address</label>
+            <input type="email" id="contactEmail" required placeholder="alex@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="contactTopic">Topic</label>
+            <select id="contactTopic">
+              <option value="review">Product Review Question</option>
+              <option value="correction">Price / Spec Correction</option>
+              <option value="partnership">Advertising &amp; Partnerships</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" rows="5" required placeholder="How can we help?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" id="contactSubmitBtn">Send Message</button>
+          <div class="form-status" id="contactStatus" aria-live="polite"></div>
+        </form>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <span>&copy; 2026 GearBench Media.</span>
+        <span>
+          <a href="affiliate-disclosure.html">Affiliate Disclosure</a> ·
+          <a href="privacy-policy.html">Privacy Policy</a> ·
+          <a href="contact.html">Contact</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

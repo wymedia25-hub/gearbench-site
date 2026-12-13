@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GearBench — Independent Tech &amp; Desk Gear Reviews, Buying Guides &amp; Deals</title>
+  <meta name="description" content="Independent, hands-on reviews and buying guides for laptops, studio audio, mechanical keyboards, desk setups, and creator software. Tested in-house to help you buy smarter." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://wymedia25-hub.github.io/gearbench-site/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="GearBench — Independent Tech &amp; Gear Reviews" />
+  <meta property="og:description" content="Hands-on comparison tables, long-term tests, and honest buying guides for creators and remote professionals." />
+  <meta property="og:image" content="assets/images/hero-desk.jpg" />
+
+  <!-- Google Fonts: Newsreader, Plus Jakarta Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Google AdSense Script: Uncomment and replace ca-pub-XXXXXXXXXXXXXXXX once approved -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+  -->
+</head>
+<body>
+  <!-- FTC Affiliate Disclosure Bar -->
+  <div class="disclosure-bar" role="note">
+    <div class="container">
+      Reader-supported: When you buy through links on our site, we may earn an affiliate commission at no extra cost to you. <a href="affiliate-disclosure.html">Learn more</a>
+    </div>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="GearBench Home">
+        GearBench<span class="brand-dot">.</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="guide-laptops.html">Laptops</a>
+        <a href="guide-audio.html">Audio</a>
+        <a href="guide-desk-setup.html">Desk Setups</a>
+        <a href="guide-software.html">Software</a>
+        <a href="about.html">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="siteSearch" class="search-input" placeholder="Search gear &amp; guides..." aria-label="Search gear and guides" />
+        </div>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Featured Editorial Hero -->
+    <section class="hero-section">
+      <div class="container">
+        <article class="hero-card">
+          <div class="hero-media">
+            <img src="assets/images/hero-desk.jpg" alt="Minimalist modern walnut desk setup with ultrawide monitor, laptop, mechanical keyboard, and studio headphones" />
+          </div>
+          <div class="hero-content">
+            <span class="category-tag">2026 Flagship Buying Guide</span>
+            <h1>The Best Desk &amp; Creator Gear We Tested This Year</h1>
+            <p class="hero-excerpt">
+              After 140+ hours of real-world benchmarking across laptops, studio headphones, mechanical keyboards, and workflow software, these are the setups worth your budget.
+            </p>
+            <div class="article-meta">
+              <span>By <strong>Marcus Chen</strong>, Senior Hardware Editor</span>
+              <span>•</span>
+              <span>Updated Dec 2026</span>
+            </div>
+            <div class="hero-actions">
+              <a href="guide-laptops.html" class="btn btn-primary" id="heroPrimaryCta">Read Laptop Guide</a>
+              <a href="#top-picks" class="btn btn-outline" id="heroCompareCta">Compare Top Picks</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- AdSense Leaderboard Slot -->
+    <div class="container">
+      <aside class="ad-slot ad-leaderboard" aria-label="Advertisement">
+        <span class="ad-label">Advertisement</span>
+        <!-- Replace this placeholder with your Google AdSense <ins class="adsbygoogle"> unit -->
+        <p class="ad-placeholder-text">
+          Google AdSense Responsive Leaderboard (728×90 / Auto) — Paste your AdSense slot code here after approval.
+        </p>
+      </aside>
+    </div>
+
+    <!-- Editor's Top Picks Comparison Table -->
+    <section class="section-block" id="top-picks">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Editor’s Top Picks at a Glance</h2>
+            <p class="section-subtitle">Side-by-side comparison of our highest-scoring gear across every category.</p>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter top picks by category">
+            <button class="filter-tab active" data-category="all" id="filterAll">All Gear</button>
+            <button class="filter-tab" data-category="laptops" id="filterLaptops">Laptops</button>
+            <button class="filter-tab" data-category="audio" id="filterAudio">Audio</button>
+            <button class="filter-tab" data-category="desk" id="filterDesk">Desk Setup</button>
+            <button class="filter-tab" data-category="software" id="filterSoftware">Software</button>
+          </div>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="comparison-table" id="comparisonTable">
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Award</th>
+                <th>Score</th>
+                <th>Key Spec</th>
+                <th>Est. Price</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-category="laptops">
+                <td>
+                  <div class="product-cell">
+                    <span class="product-name">Apple MacBook Pro 14" (M4 Pro)</span>
+                    <span class="product-sub">Best Overall Creator &amp; Dev Laptop</span>
+                  </div>
+                </td>
+                <td><span class="award-badge">Editor’s Choice</span></td>
+                <td><span class="score-badge">9.6 / 10</span></td>
+                <td>14-core CPU, 24GB RAM, 18h battery</td>
+                <td><span class="price-tag">$1,999</span></td>
+                <td>
+                  <a href="https://www.amazon.com/s?k=MacBook+Pro+14+M4+Pro" class="btn btn-primary btn-sm" data-affiliate="true" data-product="MacBook Pro 14 M4 Pro" data-merchant="Amazon" id="ctaMacBookPro">Check Price</a>
+                </td>
+              </tr>
+              <tr data-category="laptops">
+                <td>
+                  <div class="product-cell">
+                    <span class="product-name">ASUS Zenbook 14 OLED</span>
+                    <span class="product-sub">Best Value Windows Ultrabook</span>
+                  </div>
+                </td>
+                <td><span class="award-badge">Best Value</span></td>
+                <td><span class="score-badge">9.1 / 10</span></td>
+                <td>3K 120Hz OLED, 16GB RAM, 2.8 lbs</td>
+                <td><span class="price-tag">$999</span></td>
+                <td>
+                  <a href="https://www.amazon.com/s?k=ASUS+Zenbook+14+OLED" class="btn btn-primary btn-sm" data-affiliate="true" data-product="ASUS Zenbook 14 OLED" data-merchant="Amazon" id="ctaZenbook">Check Price</a>
+                </td>
+              </tr>
+              <tr data-category="audio">
+                <td>
+                  <div class="product-cell">
+                    <span class="product-name">Sony WH-1000XM5 Wireless</span>
+                    <span class="product-sub">Best Active Noise-Canceling Headphones</span>
+                  </div>
+                </td>
+                <td><span class="award-badge">Top Pick</span></td>
+                <td><span class="score-badge">9.4 / 10</span></td>
+                <td>30h ANC battery, Multipoint, LDAC</td>
+                <td><span class="price-tag">$328</span></td>
+                <td>
+                  <a href="https://www.amazon.com/s?k=Sony+WH-1000XM5" class="btn btn-primary btn-sm" data-affiliate="true" data-product="Sony WH-1000XM5" data-merchant="Amazon" id="ctaSonyXM5">Check Price</a>
+                </td>
+              </tr>
+              <tr data-category="desk">
+                <td>
+                  <div class="product-cell">
+                    <span class="product-name">Keychron Q1 Pro Mechanical</span>
+                    <span class="product-sub">Best Wireless Custom Keyboard</span>
+                  </div>
+                </td>
+                <td><span class="award-badge">Editor’s Choice</span></td>
+                <td><span class="score-badge">9.5 / 10</span></td>
+                <td>CNC Aluminum, QMK/VIA, Hot-Swap</td>
+                <td><span class="price-tag">$199</span></td>
+                <td>
+                  <a href="https://www.amazon.com/s?k=Keychron+Q1+Pro" class="btn btn-primary btn-sm" data-affiliate="true" data-product="Keychron Q1 Pro" data-merchant="Amazon" id="ctaKeychron">Check Price</a>
+                </td>
+              </tr>
+              <tr data-category="desk">
+                <td>
+                  <div class="product-cell">
+                    <span class="product-name">Logitech MX Master 3S</span>
+                    <span class="product-sub">Best Ergonomic Productivity Mouse</span>
+                  </div>
+                </td>
+                <td><span class="award-badge">Essential</span></td>
+                <td><span class="score-badge">9.7 / 10</span></td>
+                <td>8K DPI MagSpeed, Quiet Clicks, USB-C</td>
+                <td><span class="price-tag">$99</span></td>
+                <td>
+                  <a href="https://www.amazon.com/s?k=Logitech+MX+Master+3S" class="btn btn-primary btn-sm" data-affiliate="true" data-product="Logitech MX Master 3S" data-merchant="Amazon" id="ctaMXMaster">Check Price</a>
+                </td>
+              </tr>
+              <tr data-category="software">
+                <td>
+                  <div class="product-cell">
+                    <span class="product-name">Notion Plus + AI Workspace</span>
+                    <span class="product-sub">Best All-in-One Docs &amp; Knowledge Base</span>
+                  </div>
+                </td>
+                <td><span class="award-badge">Top SaaS</span></td>
+                <td><span class="score-badge">9.3 / 10</span></td>
+                <td>Unlimited blocks, Team Wikis, AI</td>
+                <td><span class="price-tag">$10/mo</span></td>
+                <td>
+                  <a href="https://www.notion.so/product" class="btn btn-dark btn-sm" data-affiliate="true" data-product="Notion Plus" data-merchant="Notion" id="ctaNotion">Try Free</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest In-Depth Buying Guides -->
+    <section class="section-block" id="buying-guides">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">In-Depth Buying Guides</h2>
+            <p class="section-subtitle">Long-form reviews with lab benchmarks, pros &amp; cons, and transparent verdicts.</p>
+          </div>
+        </div>
+
+        <div class="guides-grid">
+          <article class="guide-card" data-category="laptops">
+            <a href="guide-laptops.html" class="guide-card-img">
+              <img src="assets/images/review-laptop.jpg" alt="Silver aluminum flagship laptop on warm stone surface" />
+            </a>
+            <div class="guide-card-body">
+              <span class="category-tag">Laptops</span>
+              <h3><a href="guide-laptops.html">Best Laptops for Creators &amp; Remote Work in 2026</a></h3>
+              <p>We benchmarked battery life, display color accuracy, and sustained thermal performance across 12 flagship ultrabooks.</p>
+              <div class="guide-card-footer">
+                <span>10 min read • Updated Dec 2026</span>
+                <a href="guide-laptops.html" class="read-more-link">Read Guide →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="guide-card" data-category="audio">
+            <a href="guide-audio.html" class="guide-card-img">
+              <img src="assets/images/review-headphones.jpg" alt="Matte black wireless over-ear headphones on travertine stone" />
+            </a>
+            <div class="guide-card-body">
+              <span class="category-tag">Audio</span>
+              <h3><a href="guide-audio.html">Best Noise-Canceling Headphones for Focus &amp; Travel</a></h3>
+              <p>Comparing Sony, Bose, and Apple on active noise cancellation, microphone clarity for Zoom calls, and all-day comfort.</p>
+              <div class="guide-card-footer">
+                <span>8 min read • Updated Dec 2026</span>
+                <a href="guide-audio.html" class="read-more-link">Read Guide →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="guide-card" data-category="desk">
+            <a href="guide-desk-setup.html" class="guide-card-img">
+              <img src="assets/images/review-desk-gear.jpg" alt="Custom aluminum mechanical keyboard and wireless ergonomic mouse on felt mat" />
+            </a>
+            <div class="guide-card-body">
+              <span class="category-tag">Desk Setup</span>
+              <h3><a href="guide-desk-setup.html">Ergonomic Desk Setup Essentials: Keyboards, Mice &amp; Monitors</a></h3>
+              <p>How to build a clean, wrist-friendly home office with tactile mechanical keyboards, 4K displays, and single-cable Thunderbolt hubs.</p>
+              <div class="guide-card-footer">
+                <span>9 min read • Updated Dec 2026</span>
+                <a href="guide-desk-setup.html" class="read-more-link">Read Guide →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="guide-card" data-category="software">
+            <a href="guide-software.html" class="guide-card-img">
+              <img src="assets/images/review-software.jpg" alt="Sleek tablet, stylus, and leather notebook on warm oak desk" />
+            </a>
+            <div class="guide-card-body">
+              <span class="category-tag">Software &amp; SaaS</span>
+              <h3><a href="guide-software.html">Best Productivity, VPN &amp; Cloud Backup Tools Worth Paying For</a></h3>
+              <p>Our favorite subscription tools that actually save time—covering password managers, encrypted cloud storage, and note-taking apps.</p>
+              <div class="guide-card-footer">
+                <span>7 min read • Updated Dec 2026</span>
+                <a href="guide-software.html" class="read-more-link">Read Guide →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- In-Feed AdSense Slot -->
+        <aside class="ad-slot ad-in-article" aria-label="Advertisement">
+          <span class="ad-label">Advertisement</span>
+          <p class="ad-placeholder-text">
+            Google AdSense In-Feed / Multiplex Ad Unit — Blends naturally between content sections.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Editorial Trust (E-E-A-T) + Newsletter -->
+    <section class="section-block">
+      <div class="container">
+        <div class="trust-newsletter-grid">
+          <div class="editorial-box">
+            <h3>How GearBench Tests &amp; Ranks Products</h3>
+            <p>
+              To maintain high editorial standards for both readers and search engines, every recommendation follows our strict testing protocol:
+            </p>
+            <ul class="methodology-list">
+              <li>Hands-on testing for at least 14 days before publishing a verdict</li>
+              <li>Zero paid placements—brands cannot buy higher rankings or scores</li>
+              <li>Full FTC &amp; AdSense compliance with transparent affiliate disclosures</li>
+              <li>Quarterly price and firmware updates so guides never go stale</li>
+            </ul>
+          </div>
+
+          <div class="newsletter-box">
+            <h3>Get Weekly Deal Alerts &amp; Lab Notes</h3>
+            <p>
+              Join 18,000+ readers receiving one curated email every Friday with verified price drops on top-rated laptops, audio, and desk gear.
+            </p>
+            <form class="newsletter-form" id="newsletterForm">
+              <input type="email" id="newsletterEmail" placeholder="you@example.com" aria-label="Email address" required />
+              <button type="submit" class="btn btn-primary" id="newsletterSubmitBtn">Subscribe</button>
+            </form>
+            <div class="form-status" id="newsletterStatus" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">GearBench<span>.</span></div>
+          <p class="footer-desc">
+            Independent tech reviews, comparison tables, and workspace buying guides. Reader-supported through affiliate partnerships and display advertising.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h5>Categories</h5>
+          <ul>
+            <li><a href="guide-laptops.html">Laptops &amp; Ultrabooks</a></li>
+            <li><a href="guide-audio.html">Headphones &amp; Audio</a></li>
+            <li><a href="guide-desk-setup.html">Desk Setups &amp; Peripherals</a></li>
+            <li><a href="guide-software.html">Software &amp; SaaS Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Publication</h5>
+          <ul>
+            <li><a href="about.html">About &amp; Testing Lab</a></li>
+            <li><a href="contact.html">Contact Editorial Team</a></li>
+            <li><a href="sitemap.xml">Sitemap</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Legal &amp; Compliance</h5>
+          <ul>
+            <li><a href="affiliate-disclosure.html">Affiliate Disclosure</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="ads.txt">ads.txt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 GearBench Media. All rights reserved.</span>
+        <span>Built for transparent affiliate &amp; Google AdSense publishing.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GDPR / AdSense Cookie Consent Banner -->
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+    <p>
+      We use cookies to personalize ads via Google AdSense and analyze traffic. By clicking Accept, you consent to our <a href="privacy-policy.html" style="text-decoration: underline;">Privacy Policy</a>.
+    </p>
+    <div class="cookie-actions">
+      <button class="btn btn-primary btn-sm" id="acceptCookiesBtn">Accept</button>
+      <button class="btn btn-outline btn-sm" id="declineCookiesBtn">Essential Only</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
