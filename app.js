@@ -22,8 +22,8 @@ const SITE_CONFIG = {
     trackClicks: true
   },
   analytics: {
-    enabled: false,
-    measurementId: '' // Add your GA4 Measurement ID (e.g. 'G-XXXXXXXXXX') and set enabled: true
+    enabled: true,
+    measurementId: 'G-27FQ2NZ997'
   }
 };
 
