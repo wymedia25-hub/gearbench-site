@@ -9,8 +9,8 @@
 
 const SITE_CONFIG = {
   adsense: {
-    enabled: false, // Set to true once your Google AdSense account is approved
-    publisherId: 'ca-pub-XXXXXXXXXXXXXXXX',
+    enabled: true,
+    publisherId: 'ca-pub-6085210935110105',
     slots: {
       leaderboard: '1111111111',
       inArticle: '2222222222',
