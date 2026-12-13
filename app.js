@@ -18,7 +18,7 @@ const SITE_CONFIG = {
     }
   },
   affiliate: {
-    amazonTag: 'gearbench-20',
+    amazonTag: 'gearbench08-20',
     trackClicks: true
   }
 };
