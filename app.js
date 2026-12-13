@@ -20,10 +20,15 @@ const SITE_CONFIG = {
   affiliate: {
     amazonTag: 'gearbench08-20',
     trackClicks: true
+  },
+  analytics: {
+    enabled: false,
+    measurementId: '' // Add your GA4 Measurement ID (e.g. 'G-XXXXXXXXXX') and set enabled: true
   }
 };
 
 document.addEventListener('DOMContentLoaded', () => {
+  initAnalytics();
   initMobileMenu();
   initCategoryFilters();
   initSearchFilter();
@@ -32,6 +37,24 @@ document.addEventListener('DOMContentLoaded', () => {
   initContactForm();
   initCookieBanner();
 });
+
+/* Google Analytics 4 (GA4) Dynamic Loader */
+function initAnalytics() {
+  const { enabled, measurementId } = SITE_CONFIG.analytics || {};
+  if (!enabled || !measurementId) return;
+
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function gtag() {
+    window.dataLayer.push(arguments);
+  };
+  window.gtag('js', new Date());
+  window.gtag('config', measurementId);
+
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(measurementId)}`;
+  document.head.appendChild(script);
+}
 
 /* Mobile Navigation Toggle */
 function initMobileMenu() {
