@@ -1104,7 +1104,7 @@ button, input, textarea, select {
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 960px) {
   .main-nav {
     display: none;
     position: absolute;
