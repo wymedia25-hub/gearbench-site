@@ -149,7 +149,9 @@ function initAffiliateTracking() {
       if (typeof window.gtag === 'function') {
         window.gtag('event', 'affiliate_click', {
           product_name: product,
-          merchant_name: merchant
+          merchant_name: merchant,
+          page_path: window.location.pathname,
+          link_url: link.href
         });
       }
       console.info(`[Affiliate Click] Product: ${product} | Merchant: ${merchant}`);
