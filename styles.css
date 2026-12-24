@@ -5,25 +5,25 @@
 
 :root {
   /* Color Palette */
-  --bg-paper: #FAF9F6;
+  --bg-paper: #FFFFFF;
   --bg-surface: #FFFFFF;
-  --bg-subtle: #F3F1EC;
-  --bg-dark: #141413;
+  --bg-subtle: #F7F8F8;
+  --bg-dark: #131921;
 
-  --text-primary: #18181B;
-  --text-secondary: #52525B;
-  --text-muted: #71717A;
-  --text-inverse: #FAF9F6;
+  --text-primary: #0F1111;
+  --text-secondary: #565959;
+  --text-muted: #6F7373;
+  --text-inverse: #FFFFFF;
 
-  --accent-primary: #C2410C;
-  --accent-primary-hover: #9A3412;
-  --accent-soft: #FFF7ED;
+  --accent-primary: #C7511F;
+  --accent-primary-hover: #B12704;
+  --accent-soft: #FFF8EC;
 
-  --trust-green: #15803D;
+  --trust-green: #067D62;
   --trust-green-bg: #F0FDF4;
 
-  --border-hairline: #E6E3DC;
-  --border-strong: #D4CFC4;
+  --border-hairline: #D5D9D9;
+  --border-strong: #BBBFBF;
 
   /* Typography */
   --font-serif: 'Newsreader', Georgia, Cambria, "Times New Roman", serif;
@@ -126,7 +126,7 @@ button, input, textarea, select {
   position: sticky;
   top: 0;
   z-index: 100;
-  background-color: rgba(250, 249, 246, 0.94);
+  background-color: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border-hairline);
 }
